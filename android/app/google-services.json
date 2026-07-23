@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "988538245843",
+    "project_id": "cotizapp-a9ee1",
+    "storage_bucket": "cotizapp-a9ee1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988538245843:android:332739f760c6561bf67a26",
+        "android_client_info": {
+          "package_name": "com.example.cotizapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "988538245843-44bk2ldmagrdciar0pjp8o6n0unhto70.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cotizapp",
+            "certificate_hash": "d60d4003a679d69cf5642714ba165cd50e779c7c"
+          }
+        },
+        {
+          "client_id": "988538245843-m9p8p4e7l2cm6qcmlcl6k3v9qib6knqb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cotizapp",
+            "certificate_hash": "7428115bb62d57d657a1f13ae4b0b2ec34103525"
+          }
+        },
+        {
+          "client_id": "988538245843-i3gc4sqv8dp7dp3ijn2q4rsd7ur2t27m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChYGbuuAdxk0IqaE7a3fzemifOnFP4vHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "988538245843-i3gc4sqv8dp7dp3ijn2q4rsd7ur2t27m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "988538245843-1q2v6o60takeajuratvcets27fe86gle.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cotizapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
