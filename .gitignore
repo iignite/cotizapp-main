@@ -60,9 +60,8 @@ error_*.log
 *.py
 __pycache__/
 
-# Documentation and thesis files
+# Documentation files (keep Excel)
 tesis_*.docx
-carta_gantt.*
 bibliografia_apa.md
 diagramas_uml_plantuml.md
 capturas_requeridas.md
